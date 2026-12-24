@@ -12,6 +12,12 @@ The interactive HTML version includes expandable objectives, checkboxes, and bro
 
 [Open the senior backend curriculum](https://harishyadav-dev.github.io/Full-Stack-AI-Engineer-Roadmap/curriculum/Senior_CSharp_DotNet_Backend_Interview_Reference.html) · [View the HTML source](curriculum/Senior_CSharp_DotNet_Backend_Interview_Reference.html)
 
+## Senior .NET + GenAI Engineer Roadmap
+
+[Open the interactive Senior .NET + GenAI roadmap](https://harishyadav-dev.github.io/Full-Stack-AI-Engineer-Roadmap/career-roadmap/senior-dotnet-genai-roadmap.html) · [View the HTML source](career-roadmap/senior-dotnet-genai-roadmap.html)
+
+The 26-week roadmap includes detailed learning subtopics, progress checklists, hands-on projects, AWS deployment, GenAI/RAG/agentic AI, and interview preparation.
+
 ## Curriculum V2
 
 - **25 domains**
